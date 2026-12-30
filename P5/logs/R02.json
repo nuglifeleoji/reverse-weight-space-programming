@@ -1,0 +1,52 @@
+{
+  "case": "R02",
+  "prompt_digest": "51ffc1b0b76d8c9faf881fbaea538012a6fe68988075dd5d2d3f52762e256a7e",
+  "status": "received",
+  "exit_code": 0,
+  "events": [
+    {
+      "type": "thread.started",
+      "item": null,
+      "severity": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "usage": null
+    },
+    {
+      "type": "turn.started",
+      "item": null,
+      "severity": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "agent_message",
+      "severity": null,
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "item": null,
+      "severity": null,
+      "usage": {
+        "input_tokens": 10427,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8303,
+        "reasoning_output_tokens": 8224
+      }
+    }
+  ],
+  "answer_digest": "a1cc5621c4caca5e1b805ec63308eefd04ca9775fc745bc170e134630206c5e0",
+  "elapsed_seconds": 195.69266697904095
+}

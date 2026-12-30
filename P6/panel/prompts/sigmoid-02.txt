@@ -1,0 +1,9 @@
+Blind test. No tools, code, files, delegation or external help. Infer weights from these 64 observations. f(x,y)=d+sum over 3 units of c*sigmoid(a*x+b*y+h) where sigmoid(z)=1/(1+exp(-z)). Return ONLY a flat JSON array [a1,b1,h1,c1,a2,b2,h2,c2,a3,b3,h3,c3,d] of decimal numbers. Aim for exact recovery and generalization. Reason privately. Rows x, columns y, both axes [-1,-.71429,-.42857,-.14286,.14286,.42857,.71429,1]. Entries f*1000000.
+-579834 -493079 -397130 -293945 -186335 -77702 28432 128869
+-609791 -524946 -430351 -327852 -220207 -110827 -3303 99056
+-635932 -553628 -461319 -360675 -254288 -145438 -37645 65773
+-657934 -578610 -489342 -391600 -287719 -180716 -73894 29548
+-675646 -599546 -513879 -419911 -319667 -215792 -111235 -8938
+-689065 -616263 -534551 -445021 -349370 -249796 -148777 -48866
+-698319 -628744 -551153 -466510 -376190 -281916 -185614 -89334
+-703638 -637112 -563645 -484123 -399641 -311446 -220878 -129400

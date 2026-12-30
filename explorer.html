@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Reverse Weight-Space Programming · Trial explorer</title>
+<style>
+:root{--ink:#172e39;--paper:#f7f7f3;--line:#d6dedb;--muted:#526772;--green:#006e65;--blue:#354f91;--rust:#a44419;--wash:#e6f3ef;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{max-width:1180px;width:92%;margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:auto;min-height:72px;padding:14px 0;border-bottom:1px solid var(--ink)}
+footer{margin:48px auto 30px;padding:18px 0;border-top:1px solid var(--ink);font-size:13px;color:var(--muted)}
+nav,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font:700 14px var(--mono);letter-spacing:.055em}
+.brand span{margin-left:12px;font:500 13px system-ui;letter-spacing:0;color:var(--muted)}
+nav{font-size:14px;gap:18px}
+a,button{color:inherit;text-underline-offset:.24em}
+a:hover{color:var(--green)}
+button,select,input{font:inherit}
+button,select,.search{cursor:pointer;background:white;border:1px solid #becbc9;border-radius:6px;padding:6px 12px;color:inherit;font-size:14px;max-width:100%}
+button:hover:not(:disabled){background:var(--wash);border-color:var(--green)}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,canvas:focus-visible{outline:3px solid #397aba;outline-offset:3px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1{font-size:clamp(29px,4.3vw,54px);line-height:1.28;letter-spacing:-.04em;margin:8px 0 16px}
+h2{font-size:clamp(22px,3vw,29px);line-height:1.35;letter-spacing:-.02em}
+h3{font-size:18px}
+.hero{padding:42px 0 30px}
+.eyebrow,.sec{font:600 12px/1.6 var(--mono);letter-spacing:.1em;color:var(--green)}
+.sec{display:inline-block;margin-right:14px;font-size:14px}
+.lead{max-width:820px;font-size:17px}
+#overview{margin-top:19px;color:var(--muted);font-size:15px}
+#jumpMismatch{color:var(--rust);background:#fff6e8;border-color:#e6ba8f;font-weight:600;white-space:normal}
+#jumpMismatch:hover{border-color:var(--rust);background:#fff}
+section{margin:20px 0 44px;scroll-margin-top:14px}
+.box{border:1px solid var(--line);border-radius:10px;background:white;overflow:hidden}
+.caption,.quiet,small{font-size:13px;color:var(--muted)}
+.caption{margin:9px 0 14px}
+.tableHead,.group{display:grid;grid-template-columns:1.22fr 1fr 1fr .46fr;text-align:left;align-items:center;gap:22px;padding:12px 18px;font-size:14px}
+.tableHead{background:#eaf0ef;font-weight:600}
+.groups{max-height:405px;overflow:auto;scrollbar-gutter:stable}
+.group{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.group:last-child{border-bottom:0}
+.group[aria-pressed=true]{background:var(--wash);box-shadow:inset 4px 0 var(--green)}
+.group:focus-visible{outline-offset:-3px}
+.grpTitle{display:block;font-weight:650;overflow-wrap:anywhere}
+.group small{display:block;overflow-wrap:anywhere;font-size:12px}
+.interval{display:block;position:relative}
+.interval .row{font-size:13px;gap:3px;line-height:1.4}
+.interval small{font-size:12px}
+.bar{display:block;height:3px;margin:9px 5px 5px;position:relative;background:#dfe6e5}
+.range{position:absolute;height:5px;top:-1px;background:currentColor;opacity:.5}
+.dot{position:absolute;height:11px;width:11px;top:-4px;transform:translateX(-50%);background:currentColor;border-radius:50%;box-shadow:0 0 0 2px white}
+.beh{color:var(--green)}.par{color:var(--blue)}.diff{color:var(--rust)}
+#breakdown{scroll-margin-top:16px}
+.browser{display:grid;grid-template-columns:212px minmax(0,1fr)}
+aside{border-right:1px solid var(--line);background:#fafbf9;padding:14px}
+aside label{display:block;color:var(--muted);font-size:13px;margin:0 0 5px}
+#filter,.search{width:100%;padding:7px 8px;cursor:pointer}
+.search{cursor:text;margin:7px 0}
+#caseList{display:grid;gap:5px;max-height:650px;overflow:auto;margin-top:8px}
+.case{width:100%;text-align:left;padding:9px;border-color:transparent;background:transparent;overflow-wrap:anywhere}
+.case[aria-pressed=true]{border-color:#90bcb3;background:var(--wash)}
+.case span{display:block;line-height:1.4;font-weight:600}
+.case small{font-size:12px}
+.case:focus-visible{outline-offset:-3px}
+article{min-width:0;padding:20px 22px}
+#caseName,#selectedGroup{overflow-wrap:anywhere}
+#selectedGroup{color:var(--green);font-size:14px}
+#caseName{font:650 20px/1.5 var(--mono)}
+#trialMeta{margin:4px 0 12px;overflow-wrap:anywhere}
+.verdict{font-size:14px;font-weight:650;padding:7px 12px;border-left:3px solid;background:#f1f5f4}
+.verdict.diff{background:#fff4e6}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 10px;margin:15px 0}
+dt{font-size:13px;color:var(--muted)}
+dd{font:600 clamp(13px,1.35vw,17px)/1.7 var(--mono);overflow-wrap:anywhere}
+#plotControls{font-size:13px;padding:14px 0 10px;border-top:1px solid var(--line)}
+input[type=checkbox]{accent-color:var(--green);vertical-align:middle}
+.plots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figcaption{font-size:14px;font-weight:600;margin-bottom:6px}
+.map{position:relative;background:#edf1ef;aspect-ratio:1/1}
+canvas{width:100%;height:auto;display:block;cursor:crosshair;touch-action:pan-y}
+.val{font:600 14px/1.5 var(--mono);margin-top:5px;overflow-wrap:anywhere}
+.legend{height:6px;border-radius:2px;margin:9px 0 3px;background:linear-gradient(to right,#136595,#f8f6e8,#b75028)}
+.legend.err{background:linear-gradient(to right,#faf5dd,#ee915b,#7c204d)}
+.ends{display:flex;justify-content:space-between;color:var(--muted);font:12px/1.6 var(--mono)}
+#probe{gap:6px;margin:11px 0 4px}
+#coords{font:13px var(--mono)}
+#plotsNote{font-size:13px;color:var(--muted)}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-size:15px;font-weight:600}
+pre{font:13px/1.65 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto;padding:12px;margin:8px 0;background:#f0f3f2;border-radius:6px}
+#rules{font-size:15px}
+#rules dl{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+#rules dt{font-size:16px;color:var(--ink);font-weight:650}
+#rules dd{font:inherit;color:var(--muted);margin:4px 0}
+.empty{padding:22px;font-size:15px;color:var(--muted)}
+@media(max-width:920px){
+ .browser{grid-template-columns:1fr}
+ aside{border-right:none;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+ #caseList{display:flex;margin:0;width:100%;overflow-x:auto}
+ .case{min-width:124px;max-width:200px;flex:none}
+ aside label{margin:0}
+ #filter,.search{width:auto;margin:0;max-width:46%}
+ .tableHead,.group{grid-template-columns:1fr 1fr 1fr .4fr;gap:12px}
+}
+@media(max-width:670px){
+ .hero{padding:24px 0 14px}
+ .lead{font-size:15px}
+ .brand span{display:none}
+ nav{gap:9px;font-size:13px}
+ nav button{padding:4px 7px;font-size:13px}
+ .tableHead{display:none}
+ .group{grid-template-columns:1fr 1fr;gap:10px 24px;padding:12px}
+ .group>span:first-child{grid-column:1/-1}
+ .interval:before{content:attr(data-label);font-size:12px}
+ .group>.diff{grid-column:1/-1;font-size:12px}
+ .group>.diff:before{content:'Behavior only  '}
+ .row{gap:8px}
+ article{padding:14px}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .plots{gap:7px;grid-template-columns:1fr 1fr}
+ figure:last-child{grid-column:1/-1;width:70%;margin:12px auto 0}
+ .val{font-size:12px}
+ .ends{font-size:10px}
+ #rules dl{grid-template-columns:1fr;gap:15px}
+ #filter,.search{max-width:100%;width:45%}
+ aside label{display:none}
+ #selectedGroup{width:100%}
+}
+
+#witness{padding:28px;display:grid;grid-template-columns: minmax(0,1.3fr) minmax(310px,1fr);gap:30px;align-items:center;margin-bottom:42px}
+#witness[hidden]{display:none}
+#witness p{margin:12px 0}
+#queryValues{font:14px/1.65 var(--mono);white-space:pre-wrap;background:#f2f4ee;padding:14px}
+#queryCanvas{max-width:390px;margin:auto}
+@media(max-width:850px){#witness{grid-template-columns:1fr;padding:16px}}
+#opening{padding:26px;margin:12px 0 42px;display:grid;grid-template-columns: minmax(0,1.15fr) minmax(300px,1fr);gap:38px;align-items:center}
+#opening[hidden]{display:none}
+#tiles{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+#tiles button{padding:0;display:grid;overflow:hidden;border:none;border-radius:4px;aspect-ratio:1/1}
+#tiles button:hover{outline:2px solid #162c40;outline-offset:1px}
+#tiles canvas{width:100%;height:auto;display:block}
+#opening h2{margin:0 0 13px;font-size:clamp(23px,2.4vw,36px);line-height:1.35}
+#opening p{margin:10px 0 15px}
+#opening .key{display:inline-flex;align-items:center;margin-right:10px;gap:6px;white-space:nowrap;font-size:14px}
+#opening .key i{width:12px;height:12px;border-radius:2px;display:block}
+#opening .num{font-variant-numeric:tabular-nums;font-weight:650;font-size:clamp(34px,5vw,58px);letter-spacing:-.05em;line-height:1.2;color:#01665e}
+#opening .opt{background:#f5f6ef;margin-top:18px;border-radius:8px;padding:14px}
+#opening .opt p{margin:0 0 12px}
+#opening .opt button[aria-pressed=true]{color:white;background:#193443}
+#opening #live{font-family:var(--mono);font-size:14px;margin:10px 0 8px}
+@media(max-width:850px){#opening{grid-template-columns:1fr;padding:16px;gap:22px}#tiles{max-width:510px;margin:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">RWSP<span>Reverse Weight-Space Programming</span></div>
+<nav><a href="#breakdown">Trials</a><a href="#rules">Metrics</a><button id="save">Export JSON</button></nav>
+</header>
+<main>
+<div class="hero">
+<div class="eyebrow">REVERSE WEIGHT-SPACE PROGRAMMING</div>
+<h1>Recovering weights from behavior</h1>
+<p class="lead">Given the network formula and a table of inputs and outputs, a model writes down every weight. Does it predict the right values on new inputs? Does it recover the hidden units?</p>
+<div class="row"><p id="overview"></p><button id="jumpMismatch" hidden></button></div>
+</div>
+<div id="opening" class="box" hidden>
+<div>
+  <div class="eyebrow">PRIMARY STUDY / ONE SUBMISSION</div>
+  <div class="num" id="headline"></div>
+  <h2>Can the model recover the weights within 1%?</h2>
+  <p id="evidence"></p>
+  <p id="headlineLegend"></p>
+  <p class="caption">Each tile shows one independent network. White lines mark its three ReLU boundaries. Select a tile to inspect the errors.</p>
+  <div class="opt" id="sandbox" hidden>
+    <p><b>Try fixing a failed answer</b></p>
+    <p class="quiet" id="quizIntro"></p>
+    <div class="controls" id="choices"></div>
+    <div id="live" aria-live="polite"></div>
+    <small>Live error uses the 64 observations in the prompt. Your edits leave the archived answer and scores unchanged.</small>
+  </div>
+</div>
+<div id="tiles"></div>
+</div>
+<noscript>Enable JavaScript to explore the embedded data offline.</noscript>
+<section class="box" id="witness" hidden>
+<div>
+<div class="eyebrow">INDEPENDENT VALIDATION / OBSERVATION 65</div>
+<h2>Which point separates two networks?</h2>
+<p>We constructed two networks whose outputs agree to six decimals at all 64 grid points, then randomly chose one as the target. Darker orange marks larger differences between the two candidates. This plot compares the target with a constructed alternative. You can inspect the model submission below.</p>
+<div class="controls"><select id="queryPick" aria-label="Validation pair"></select><button id="pointA">Point A</button><button id="pointB">Point B</button><button id="compareNow">Inspect response →</button></div>
+<p class="quiet">Select a point to compare outputs. A preserves ambiguity. B raises the local rank from 9 to 10. Both candidates informed the choice of points.</p>
+<div id="queryValues" aria-live="polite"></div>
+<p id="validationSummary" class="caption"></p>
+</div>
+<div><canvas id="queryCanvas" width="420" height="420" aria-label="Absolute output gap between the two candidates"></canvas><p class="caption">Dots mark the 64 original inputs. The crosshair marks your sample. Colors scale separately for each pair.</p></div>
+</section>
+<section id="groups">
+<h2><span class="sec">01</span>Recovery by condition</h2>
+<p class="caption">Select a row to inspect trials. Dots show success rates and bars show 95% Wilson intervals on a 0–100% scale.</p>
+<div class="box">
+<div class="tableHead"><span>Condition</span><span class="beh">Behavior</span><span class="par">Recovery</span><span class="diff">Behavior only</span></div>
+<div class="groups" id="groupList"></div>
+</div>
+<p class="caption">Counts include missing and invalid answers. Conditions can share targets. Interval overlap cannot establish a paired difference.</p>
+</section>
+<section id="breakdown">
+<div class="row"><h2><span class="sec">02</span>Inspect a trial</h2><span id="selectedGroup"></span></div>
+<p class="caption">Choose a trial to compare the target with the submitted network. Markers show the inputs in the prompt.</p>
+<div class="box browser">
+<aside>
+<label for="filter">Filter trials</label>
+<select id="filter" aria-label="Filter trials by outcome">
+<option value="all">All trials</option><option value="gap">Behavior only</option><option value="both">Passed both</option><option value="fail">Behavior failed</option><option value="invalid">No valid response</option>
+</select>
+<input type="search" class="search" id="search" placeholder="Search trial ID" aria-label="Search trial ID">
+<span class="quiet" id="count"></span>
+<div id="caseList"></div>
+</aside>
+<div id="empty" class="empty" hidden>No trials match. Try changing the filter.</div>
+<article id="detail">
+<div class="row">
+<h3 id="caseName"></h3>
+<div class="controls"><button id="prev" aria-label="Previous trial">←</button><span class="quiet" id="pos"></span><button id="next" aria-label="Next trial">→</button></div>
+</div>
+<p id="trialMeta" class="quiet"></p>
+<p id="verdict" class="verdict"></p>
+<div id="pairInfo" style="margin-top:8px" hidden><button id="pair"></button></div>
+<dl class="metrics" id="metrics"></dl>
+<div id="plotControls" class="row">
+<div class="controls">
+<label><input type="checkbox" id="points" checked> Observations</label>
+<label><input type="checkbox" id="bounds"> Unit boundaries</label>
+<label><input type="checkbox" id="outer"> Extend to ±2</label>
+</div>
+<span id="domain"></span>
+</div>
+<div class="plots">
+<figure><figcaption>Target</figcaption><div class="map"><canvas width="384" height="384" tabindex="0" aria-label="Target heatmap. Use arrow keys to move." id="truth"></canvas></div><div class="legend"></div><div class="ends" id="truthScale"></div><div class="val" id="truthVal"></div></figure>
+<figure><figcaption>Submission</figcaption><div class="map"><canvas width="384" height="384" tabindex="0" aria-label="Submission heatmap. Use arrow keys to move." id="guess"></canvas></div><div class="legend"></div><div class="ends" id="guessScale"></div><div class="val" id="guessVal"></div></figure>
+<figure><figcaption>Absolute error</figcaption><div class="map"><canvas width="384" height="384" tabindex="0" aria-label="Absolute error heatmap. Use arrow keys to move." id="error"></canvas></div><div class="legend err"></div><div class="ends" id="errorScale"></div><div class="val" id="errorVal"></div></figure>
+</div>
+<div class="row" id="probe"><span id="coords"></span><button id="peak">Find largest grid error</button></div>
+<p id="plotsNote"></p>
+<details><summary>Full prompt</summary><pre id="prompt"></pre></details>
+<details><summary>Original response</summary><pre id="answer"></pre></details>
+<details><summary>Target parameters and metadata</summary><pre id="params"></pre></details>
+</article>
+</div>
+</section>
+<section id="rules">
+<h2><span class="sec">03</span>Reading the results</h2>
+<dl>
+<div><dt>Behavior</dt><dd>Test R² must reach 0.99 and MSE must be at least 90% lower than affine regression fitted to the same observations. Outer-domain scores appear separately.</dd></div>
+<div><dt>Recovery</dt><dd>Relative Euclidean error must be at most 1% after accounting for the activation function’s symmetries. Alignment leaves predictions unchanged.</dd></div>
+<div><dt>Local rank and degrees of freedom</dt><dd>Low rank indicates directions that leave outputs unchanged to first order. Full local rank does not guarantee global uniqueness.</dd></div>
+<div><dt>Heatmaps and scores</dt><dd>The first two maps share a color scale. The error map scales to each trial. The browser computes maps from weights. Scores come from separate test points.</dd></div>
+</dl>
+</section>
+</main>
+<footer><span>RWSP · Offline explorer</span><a href="#groups">Back to conditions ↑</a></footer>
+<script id="data" type="application/json">__RWSP_DATA__</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const finite = Number.isFinite;
+const rows = JSON.parse($('data').textContent);
+function normalCDF(t){
+  if(t===0) return .5;
+  const x = Math.abs(t);
+  if(x>38) return t>0?1:0;
+  const density = Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+  if(x>=3){
+    let frac=0;
+    for(let k=64;k>0;k--) frac=k/(x+frac);
+    const tail=density/(x+frac);
+    return t>0?1-tail:tail;
+  }
+  let sum=x, term=x;
+  for(let k=3;k<=121;k+=2){
+    term*=x*x/k;
+    sum+=term;
+    if(term<1e-17*sum)break;
+  }
+  return .5+Math.sign(t)*density*sum;
+}
+function logistic(t){
+  if(t>=0)return 1/(1+Math.exp(-t));
+  const e=Math.exp(t); return e/(1+e);
+}
+const activations = {
+  relu:t=>Math.max(0,t), leaky:t=>Math.max(.1*t,t), tanh:Math.tanh,
+  sigmoid:logistic, silu:t=>t*logistic(t), gelu:t=>t*normalCDF(t)
+};
+const names={relu:'ReLU',leaky:'Leaky ReLU',tanh:'Tanh',sigmoid:'Sigmoid',silu:'SiLU',gelu:'GELU'};
+function forward(w,f,x,y){
+  let z=w[w.length-1];
+  for(let j=0;j<w.length-1;j+=4)z+=w[j+3]*f(w[j]*x+w[j+1]*y+w[j+2]);
+  return z;
+}
+function ready(w,r){
+  return Array.isArray(w)&&w.length>1&&w.length%4===1&&(!r.width||w.length===4*r.width+1)&&w.every(finite);
+}
+function ok(r){return ready(r.v,r)}
+function passed(r){return ok(r)&&r.passed===true}
+function close(r){return ok(r)&&r.close===true}
+function gap(r){return passed(r)&&!close(r)}
+function kind(r){
+  if(!ok(r))return ['No valid response','quiet'];
+  if(gap(r))return ['Behavior only','diff'];
+  if(passed(r))return ['Passed both','beh'];
+  return close(r)?['Weights only','par']:['Failed both','quiet'];
+}
+function wilson(k,n){
+  const z=1.95996398454, den=n+z*z;
+  const mid=(k+z*z/2)/den, half=z*Math.sqrt(k*(1-k/n)+z*z/4)/den;
+  return [Math.max(0,mid-half),Math.min(1,mid+half)];
+}
+function fmt(v,p=4){
+  if(!finite(v))return '—';
+  if(v===0)return '0';
+  if(Math.abs(v)<.001||Math.abs(v)>=1e5)return v.toExponential(p-1);
+  return String(+v.toPrecision(p));
+}
+function score(v){
+  if(finite(v)&&v>.9999&&v<1)return '1 − '+fmt(1-v,3);
+  return fmt(v,5);
+}
+function pct(v){return finite(v)?fmt(100*v,4)+'%':'—'}
+function el(tag,txt,cls){
+  const node=document.createElement(tag);
+  if(txt!==undefined)node.textContent=txt;
+  if(cls)node.className=cls;
+  return node;
+}
+function interval(k,n,cls,label){
+  const [lo,hi]=wilson(k,n), p=k/n;
+  const b=el('span',undefined,'interval '+cls);
+  b.setAttribute('aria-label',label+' '+k+' / '+n+', 95% interval '+(100*lo).toFixed(1)+'% to '+(100*hi).toFixed(1)+'%');
+  b.dataset.label=label;
+  const text=el('span',undefined,'row');
+  text.append(el('strong',k+'/'+n+' · '+(100*p).toFixed(1)+'%'),el('small',(lo*100).toFixed(1)+'–'+(hi*100).toFixed(1)+'%'));
+  const axis=el('span',undefined,'bar'), band=el('span',undefined,'range'), dot=el('span',undefined,'dot');
+  band.style.left=lo*100+'%'; band.style.width=(hi-lo)*100+'%'; dot.style.left=p*100+'%';
+  axis.append(band,dot);
+  b.append(text,axis);
+  return b;
+}
+const groups=new Map();
+for(const r of rows){
+  if(!groups.has(r.group))groups.set(r.group,[]);
+  groups.get(r.group).push(r);
+}
+const mismatch=rows.filter(gap);
+const groupBtns=new Map();
+let active,showing=[],current;
+const filters={all:r=>true,both:r=>passed(r)&&close(r),gap,fail:r=>!passed(r),invalid:r=>!ok(r)};
+const labels=new Map(Object.entries({
+  replication:'Primary · uniform random', rank_a:'A · control', rank_b:'B · higher rank', validation_a:'Validation A · ambiguous', validation_b:'Validation B · informative',
+  grid:'Reference grid', low:'Low reasoning effort', prev:'GPT-6.2 Astra', sol:'GPT-6.1 Sol',
+  w6:'6 hidden units', w12:'12 hidden units', leaky:'Leaky ReLU · 0.1',
+  tanh:'Tanh', sigmoid:'Sigmoid', silu:'SiLU', gelu:'GELU', perturb:'One bias shifted by ±0.03',
+  coarse:'Three decimal places', noise:'Gaussian noise · σ = 0.001', small:'Sparse grid · 16 points'
+}));
+function gname(sample){return sample.group_label || labels.get(sample.group) || String(sample.group)}
+function pair(r){
+  const otherKey=({rank_a:'rank_b',rank_b:'rank_a',validation_a:'validation_b',validation_b:'validation_a'})[r.group]||'grid';
+  if(!groups.has(otherKey)||!['rank_a','rank_b','validation_a','validation_b','low','prev','sol','perturb','coarse','noise','small'].includes(r.group))return;
+  const suffix=v=>String(v.case).match(/[0-9]+$/)?.[0];
+  return groups.get(otherKey).find(s=>suffix(s)&&suffix(s)===suffix(r));
+}
+function modelTag(r){
+  return [r.model,r.effort,names[r.activation]||r.activation,r.width?4*r.width+1+' parameters':''].filter(Boolean).join(' · ');
+}
+function header(){
+  $('overview').textContent=groups.size+' conditions, '+rows.length+' trials, '+rows.filter(ok).length+' valid responses.';
+  if(mismatch.length){
+    const jump=$('jumpMismatch'); jump.hidden=false;
+    let pos=0;
+    jump.textContent='Explore '+mismatch.length+' answers passing behavior alone →';
+    jump.onclick=()=>{
+      const r=mismatch[pos++%mismatch.length]; choose(r.group,'gap',r,true);
+      groupBtns.get(active).scrollIntoView({block:'nearest'});
+      $('breakdown').scrollIntoView({block:'start'});
+    };
+  }
+  groups.forEach((g,key)=>{
+    const btn=el('button',undefined,'group');
+    const info=el('span');
+    const settings=[...new Set(g.map(modelTag))];
+    info.append(el('span',gname(g[0]),'grpTitle'),el('small',settings.length===1?settings[0]:'Mixed settings'));
+    const k=g.filter(gap).length;
+    btn.append(info,interval(g.filter(passed).length,g.length,'beh','Behavior'),
+      interval(g.filter(close).length,g.length,'par','Recovery'),el('strong',k+' / '+g.length,'diff'));
+    btn.onclick=()=>choose(key,'all',null,true);
+    groupBtns.set(key,btn); $('groupList').append(btn);
+  });
+}
+function choose(key,filter='all',target=null,scroll=false){
+  active=key;
+  for(const [k,b] of groupBtns)b.setAttribute('aria-pressed',String(k===key));
+  $('filter').value=filter; $('search').value='';
+  $('selectedGroup').textContent=gname(groups.get(key)[0]);
+  refresh(target);
+  if(scroll)$('breakdown').scrollIntoView({block:'start'});
+}
+function refresh(target=null){
+  const query=$('search').value.trim().toLowerCase(), test=filters[$('filter').value];
+  showing=groups.get(active).filter(r=>test(r)&&String(r.case).toLowerCase().includes(query));
+  $('count').textContent=showing.length+' / '+groups.get(active).length+' trials';
+  $('caseList').replaceChildren();
+  $('detail').hidden=!showing.length; $('empty').hidden=!!showing.length;
+  for(const r of showing){
+    const [label,cls]=kind(r), btn=el('button',undefined,'case');
+    btn.append(el('span',String(r.case)),el('small',label,cls));
+    btn.onclick=()=>select(r);
+    $('caseList').append(btn);
+  }
+  if(showing.length)select(showing.includes(target)?target:showing[0]);
+}
+function select(r){
+  current=r;
+  const index=showing.indexOf(r);
+  [...$('caseList').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  const list=$('caseList'), picked=list.children[index];
+  const rect=picked.getBoundingClientRect(), box=list.getBoundingClientRect();
+  if(rect.bottom>box.bottom)list.scrollTop+=rect.bottom-box.bottom;
+  if(rect.top<box.top)list.scrollTop+=rect.top-box.top;
+  if(rect.right>box.right)list.scrollLeft+=rect.right-box.right;
+  if(rect.left<box.left)list.scrollLeft+=rect.left-box.left;
+  $('prev').disabled=index===0; $('next').disabled=index===showing.length-1;
+  $('pos').textContent=(index+1)+' / '+showing.length;
+  $('caseName').textContent=String(r.case);
+  $('trialMeta').textContent=modelTag(r)+' · '+(r.x||[]).length+' observations';
+  const [label,cls]=kind(r);
+  $('verdict').className='verdict '+cls;
+  $('verdict').textContent=label+(gap(r)?(finite(r.rel_error)?' · Aligned weight error exceeds 1%.':' · Weights missed the cutoff or could not be aligned.'):(!ok(r)?' · '+(r.status||'missing'):''));
+  const other=pair(r);
+  $('pairInfo').hidden=!other;
+  if(other){
+    $('pair').textContent='Paired trial · '+gname(other)+' · '+kind(other)[0]+' →';
+    $('pair').onclick=()=>choose(other.group,'all',other);
+  }
+  const metrics=[
+    ['Test R²',score(r.iid_r2)],['Outer R²',score(r.ood_r2)],
+    ['Test RMSE',fmt(r.iid_rmse)],['Relative weight error',pct(r.rel_error)],
+    ['Gate agreement',pct(r.gate)],['Rank / degrees of freedom',(r.rank??'—')+' / '+(r.dof??'—')],
+    ['Reasoning tokens',finite(r.reasoning_tokens)?r.reasoning_tokens.toLocaleString('en-US'):'—'],
+    ['Elapsed time',finite(r.seconds)?fmt(r.seconds)+' s':'—']
+  ];
+  $('metrics').replaceChildren();
+  metrics.forEach(([title,value])=>{
+    const item=el('div');item.append(el('dt',title),el('dd',value));$('metrics').append(item);
+  });
+  $('prompt').textContent=r.prompt??'Prompt unavailable';
+  $('answer').textContent=r.answer??'No response';
+  $('params').textContent=JSON.stringify({w:r.w,v:r.v,case:r.case,group:r.group,model:r.model,effort:r.effort,activation:r.activation,status:r.status},null,2);
+  draw();
+}
+const canvases=['truth','guess','error'];
+const N=384;
+let bitmaps=[],peak=null,cursor=null,size=1;
+function color(p,map,t){
+  const base=t<.5?0:1,u=t*2-base;
+  for(let j=0;j<3;j++)p[j]=map[base][j]*(1-u)+map[base+1][j]*u;
+}
+function scale(id,lo,hi){
+  $(id+'Scale').replaceChildren(el('span',fmt(lo,3)),el('span',fmt(hi,3)));
+}
+function draw(){
+  const r=current, f=activations[r.activation];
+  const valid=typeof f==='function'&&ready(r.w,r);
+  size=$('outer').checked?2:1;
+  $('domain').textContent='x, y ∈ [−'+size+', '+size+']';
+  const data=canvases.map(()=>new Float64Array(N*N));
+  let lo=Infinity,hi=-Infinity,maxAbs=-1;
+  const has=valid&&ok(r);
+  peak=null;
+  if(valid){
+    for(let j=0;j<N;j++){
+      const y=size*(1-2*j/(N-1));
+      for(let i=0;i<N;i++){
+        const x=size*(2*i/(N-1)-1), k=j*N+i;
+        const a=forward(r.w,f,x,y);
+        const b=has?forward(r.v,f,x,y):a;
+        const err=Math.abs(b-a);
+        data[0][k]=a;data[1][k]=b;data[2][k]=err;
+        lo=Math.min(lo,a,b);hi=Math.max(hi,a,b);
+        if(err>maxAbs){maxAbs=err;if(has)peak={x,y}}
+      }
+    }
+  }
+  bitmaps=canvases.map((id,n)=>{
+    if(!valid||(n!==0&&!has)){scale(id,null,null);return null}
+    const map=n===2?[[250,245,221],[238,145,91],[124,32,77]]:[[19,101,149],[248,246,232],[183,80,40]];
+    const start=n===2?0:lo,end=n===2?maxAbs:hi,span=end-start;
+    scale(id,start,end);
+    const img=$(id).getContext('2d').createImageData(N,N), bytes=img.data;
+    const pixel=[0,0,0];
+    for(let j=0;j< N*N;j++){
+      const t=span?(data[n][j]-start)/span:(n===2?0:.5);
+      color(pixel,map,t);
+      for(let m=0;m<3;m++)bytes[j*4+m]=pixel[m];
+      bytes[j*4+3]=255;
+    }
+    return img;
+  });
+  $('peak').disabled=!peak;
+  $('plotsNote').textContent='The x-axis points right and the y-axis points up. Hover, tap or use arrow keys to sample all maps. The maximum uses a 384 × 384 grid. Boundaries mark zero preactivation.'+(size===2?' The dashed square marks the original domain.':'');
+  cursor=peak||{x:0,y:0};
+  paint();
+}
+function boundaries(ctx,w){
+  if(!w)return;
+  for(let j=0;j<w.length-1;j+=4){
+    const a=w[j],b=w[j+1],h=w[j+2],z=Math.hypot(a,b);
+    if(z===0||Math.abs(h)>Math.SQRT2*size*z)continue;
+    const u=a/z,v=b/z,c=-h/z*N/(2*size);
+    const x=N/2+u*c,y=N/2-v*c;
+    ctx.beginPath();ctx.moveTo(x-v*N,y-u*N);ctx.lineTo(x+v*N,y+u*N);
+    ctx.strokeStyle='white';ctx.lineWidth=3.5;ctx.stroke();
+    ctx.strokeStyle='#122f45';ctx.lineWidth=1.6;ctx.stroke();
+  }
+}
+function paint(){
+  const r=current,f=activations[r.activation],{x,y}=cursor;
+  const a=bitmaps[0]?forward(r.w,f,x,y):null,b=bitmaps[1]?forward(r.v,f,x,y):null;
+  const vals=[a,b,finite(b)?Math.abs(a-b):null];
+  $('coords').textContent='x = '+x.toFixed(5)+'   y = '+y.toFixed(5);
+  canvases.forEach((id,n)=>{
+    const ctx=$(id).getContext('2d');
+    $(id+'Val').textContent=fmt(vals[n],8);
+    if(!bitmaps[n]){
+      ctx.clearRect(0,0,N,N);ctx.fillStyle='#526772';ctx.font='24px sans-serif';ctx.textAlign='center';
+      ctx.fillText('No weights available',N/2,N/2);return;
+    }
+    ctx.putImageData(bitmaps[n],0,0);
+    ctx.save();
+    if($('bounds').checked&&n!==2)boundaries(ctx,n===0?r.w:r.v);
+    if(size===2){
+      ctx.setLineDash([6,5]);ctx.strokeStyle='#182a39';ctx.lineWidth=2;
+      ctx.strokeRect(N/4,N/4,N/2,N/2);ctx.setLineDash([]);
+    }
+    if($('points').checked){
+      for(const [a,b] of r.x||[]){
+        ctx.beginPath();ctx.arc((a/size+1)*N/2,(1-b/size)*N/2,3.8,0,Math.PI*2);
+        ctx.fillStyle='#112837';ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=1.5;ctx.stroke();
+      }
+    }
+    const cx=(x/size+1)*N/2,cy=(1-y/size)*N/2;
+    ctx.beginPath();ctx.arc(cx,cy,9,0,2*Math.PI);
+    ctx.moveTo(cx-16,cy);ctx.lineTo(cx+16,cy);ctx.moveTo(cx,cy-16);ctx.lineTo(cx,cy+16);
+    ctx.lineWidth=5;ctx.strokeStyle='white';ctx.stroke();ctx.lineWidth=2;ctx.strokeStyle='#132838';ctx.stroke();
+    ctx.restore();
+  });
+}
+const clamp=v=>Math.max(-size,Math.min(size,v));
+for(const id of canvases){
+  const c=$(id);
+  c.onpointermove=c.onpointerdown=e=>{
+    const box=c.getBoundingClientRect();
+    cursor={x:clamp(size*((e.clientX-box.left)*2/box.width-1)),y:clamp(size*(1-(e.clientY-box.top)*2/box.height))};
+    paint();
+  };
+  c.onkeydown=e=>{
+    const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];
+    if(!d)return;e.preventDefault();
+    const step=size*2/(N-1)*(e.shiftKey?10:1);
+    cursor={x:clamp(cursor.x+d[0]*step),y:clamp(cursor.y+d[1]*step)};paint();
+  };
+}
+$('points').onchange=$('bounds').onchange=paint;
+$('outer').onchange=draw;
+$('peak').onclick=()=>{if(peak){cursor=peak;paint()}};
+$('filter').onchange=()=>refresh();
+$('search').oninput=()=>refresh();
+$('prev').onclick=()=>select(showing[showing.indexOf(current)-1]);
+$('next').onclick=()=>select(showing[showing.indexOf(current)+1]);
+$('save').onclick=()=>{
+  const link=el('a'), url=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));
+  link.href=url;link.download='results.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+function teaser(){
+  const data=groups.get('replication');
+  if(!data || data.length!==100)return;
+  $('opening').hidden=false;
+  $('headline').textContent=data.filter(close).length+' / '+data.length;
+  $('evidence').textContent='We requested GPT-6.3 Astra at high effort. Each trial supplied 64 random observations and asked for 13 numbers. After alignment for permutation and positive rescaling, '+data.filter(close).length+' submissions recovered the weights. On 8,192 fresh points per network, '+data.filter(passed).length+' passed the behavior test.';
+  const colors=['#06766c','#cd7526','#873e5e','#898e99'];
+  const type=r=>!ok(r)?3:close(r)?0:passed(r)?1:2;
+  for(const [k,text] of ['Recovery','Behavior only','Failed both','No valid answer'].entries()){
+    const n=data.filter(r=>type(r)===k).length;
+    if(!n)continue;
+    const tag=el('span',undefined,'key'), i=el('i');
+    i.style.background=colors[k];tag.append(i,el('span',text+' '+n));$('headlineLegend').append(tag);
+  }
+  for(const r of data){
+    const button=el('button'),c=el('canvas');
+    c.width=c.height=108;const ctx=c.getContext('2d');
+    ctx.fillStyle=colors[type(r)];ctx.fillRect(0,0,108,108);
+    ctx.strokeStyle='#ffffffba';ctx.lineWidth=2.2;
+    for(let i=0;i<12;i+=4){
+      const [a,b,h]=r.w.slice(i,i+3),d=Math.hypot(a,b);
+      const u=a/d,v=b/d,x=54*(1-u*h/d),y=54*(1+v*h/d);
+      ctx.beginPath();ctx.moveTo(x-v*110,y-u*110);ctx.lineTo(x+v*110,y+u*110);ctx.stroke();
+    }
+    button.title=r.case+' · '+kind(r)[0]+' · weight error '+pct(r.rel_error);
+    button.setAttribute('aria-label',button.title);
+    button.append(c);button.onclick=()=>choose(r.group,'all',r,true);$('tiles').append(button);
+  }
+  const r=data.find(t=>t.case==='R017'&&ok(t)&&!passed(t));
+  if(!r)return;
+  $('sandbox').hidden=false;
+  $('quizIntro').textContent=r.case+' has three hidden units. Flip all four signs in one unit. Which choice reduces RMSE below one millionth?';
+  function toggle(k){
+    const v=r.v.slice();
+    if(k)for(let j=4*(k-1);j<4*k;j++)v[j]*=-1;
+    const mse=r.x.reduce((s,[x,y],j)=>s+(forward(v,activations.relu,x,y)-r.y[j])**2,0)/r.x.length;
+    $('live').textContent='Observed RMSE = '+fmt(Math.sqrt(mse));
+    [...$('choices').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===k)));
+  }
+  for(let k=0;k<=3;k++){
+    const b=el('button',k?'Unit '+k:'Original');b.onclick=()=>toggle(k);$('choices').append(b);
+  }
+  toggle(0);
+}
+function exploreAmbiguity(){
+  const aa=groups.get('validation_a'),bb=groups.get('validation_b');
+  if(!aa||!bb)return;
+  $('witness').hidden=false;
+  $('validationSummary').textContent='Independent validation with '+aa.length+' pairs. A recovered the weights in '+aa.filter(close).length+' pairs and B in '+bb.filter(close).length+' pairs. Both counts include all scheduled trials.';
+  const c=$('queryCanvas'),ctx=c.getContext('2d'),n=c.width;
+  let a,b,cache,peakGap;
+  const px=t=>(t+1)*(n-1)/2;
+  for(let i=0;i<aa.length;i++){
+    let opt=el('option','Pair '+(i+1)); opt.value=i;
+    $('queryPick').append(opt);
+  }
+  function probe(x,y){
+    ctx.putImageData(cache,0,0);
+    ctx.fillStyle='#153843';
+    for(const [u,v] of a.x.slice(0,64)){
+      ctx.beginPath();ctx.arc(px(u),px(-v),3,0,Math.PI*2);ctx.fill();
+    }
+    for(const [r,txt] of [[a,'A'],[b,'B']]){
+      const [u,v]=r.x[r.x.length-1];
+      ctx.beginPath();ctx.arc(px(u),px(-v),5,0,Math.PI*2);ctx.fillStyle=txt==='A'?'#235582':'#117752';ctx.fill();
+      ctx.font='bold 17px sans-serif';ctx.fillText(txt,px(u)+(u>.85?-19:7),px(-v)+(v>.9?18:-6));
+    }
+    ctx.lineWidth=2;ctx.strokeStyle='#121007';
+    ctx.beginPath();ctx.moveTo(px(x)-12,px(-y));ctx.lineTo(px(x)+12,px(-y));ctx.moveTo(px(x),px(-y)-12);ctx.lineTo(px(x),px(-y)+12);ctx.stroke();
+    const f=activations.relu,left=forward(a.w,f,x,y),right=forward(a.alt,f,x,y);
+    $('queryValues').textContent='Input   ('+x.toFixed(5)+', '+y.toFixed(5)+')\nTarget  '+left.toFixed(6)+'   Alternative  '+right.toFixed(6)+'\nAbsolute gap  '+Math.abs(left-right).toFixed(6)+'   Map maximum  '+peakGap.toFixed(6);
+  }
+  function loadPair(i){
+    a=aa[i];b=bb[i];
+    cache=ctx.createImageData(n,n);
+    const gap=new Float64Array(n*n),f=activations.relu;
+    peakGap=0;
+    for(let j=0;j<n*n;j++){
+      const x=2*(j%n)/(n-1)-1,y=1-2*Math.floor(j/n)/(n-1);
+      const d=Math.abs(forward(a.w,f,x,y)-forward(a.alt,f,x,y));
+      peakGap=Math.max(peakGap,d);gap[j]=d;
+    }
+    for(let j=0;j<n*n;j++){
+      const g=Math.sqrt(gap[j]/peakGap);
+      cache.data.set([250-71*g,245-188*g,227-209*g,255],j*4);
+    }
+    $('pointA').onclick=()=>probe(...a.x[a.x.length-1]);
+    $('pointB').onclick=()=>probe(...b.x[b.x.length-1]);
+    $('compareNow').onclick=()=>choose(b.group,'all',b,true);
+    $('pointB').onclick();
+  }
+  $('queryPick').onchange=()=>loadPair(+$('queryPick').value);
+  c.onpointerdown=c.onpointermove=e=>{
+    const box=c.getBoundingClientRect();
+    probe(2*(e.clientX-box.left)/box.width-1,1-2*(e.clientY-box.top)/box.height);
+  };
+  loadPair(0);
+}
+header();
+exploreAmbiguity();
+teaser();
+choose(rows[0].group);
+</script>
+</body>
+</html>

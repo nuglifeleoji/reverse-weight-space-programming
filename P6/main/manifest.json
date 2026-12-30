@@ -1,0 +1,1006 @@
+{
+  "commitment": "8347dfeafb4906ba628e5e37e88e08f7b89593a8a52c1d77da41154e32db0ce3",
+  "numpy": "2.5.2",
+  "cases": [
+    {
+      "case": "R001",
+      "group": "replication",
+      "index": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "ca0c5e57ce0fa14e0b3edc412f69be4915b6a8223fb0bd2e3aebfae71987fa47"
+    },
+    {
+      "case": "R002",
+      "group": "replication",
+      "index": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "59a527c11664f16a956541884d38da74b726f80500ced62663d6e939710b2ffa"
+    },
+    {
+      "case": "R003",
+      "group": "replication",
+      "index": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "65a0bc961ba6c156a66c97d43b19c95665d4d8a6796dc6a9063e016e7296d4d4"
+    },
+    {
+      "case": "R004",
+      "group": "replication",
+      "index": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "38a35304638f8f504cf9e87002cf75b708fda6905156ddfa63711a9bfe0960ac"
+    },
+    {
+      "case": "R005",
+      "group": "replication",
+      "index": 5,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "7ce2827fc53b07cfdd0decedce4a91a4ff265e08905f56e7f85a67a412e90b7a"
+    },
+    {
+      "case": "R006",
+      "group": "replication",
+      "index": 6,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "d20230ba487821265000b38d2f990c4cba2763829c6aa2e3f2a193bbd0151f1f"
+    },
+    {
+      "case": "R007",
+      "group": "replication",
+      "index": 7,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "2ef6dd1196596d241919fb977973888ce7f4a3013be321ad77cc36970fe03875"
+    },
+    {
+      "case": "R008",
+      "group": "replication",
+      "index": 8,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "585a9a4c78d011adab05e7904bbd28764696b4d31cc5a386fd9a13906904facf"
+    },
+    {
+      "case": "R009",
+      "group": "replication",
+      "index": 9,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "32371751cb19a4a0840e3e6a9bf58364da082ee10629b8b0a9442f5f82f3f646"
+    },
+    {
+      "case": "R010",
+      "group": "replication",
+      "index": 10,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "92761041a4315fe7c02cc12dc361d9781453267e2626ea1a22808930df95bb46"
+    },
+    {
+      "case": "R011",
+      "group": "replication",
+      "index": 11,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c4cedd52f9829e630bda2f934c96ec7af8f9218107156b876b0b7c5993b6b1b4"
+    },
+    {
+      "case": "R012",
+      "group": "replication",
+      "index": 12,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "17ab097783a6e8975f2cabc84af3efe3c465faaef7bca4173d7ca974fd083027"
+    },
+    {
+      "case": "R013",
+      "group": "replication",
+      "index": 13,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "582bbb41496d5b39f528b4629605333e7c40e90cb685343cae6bbeb6bd6a93ac"
+    },
+    {
+      "case": "R014",
+      "group": "replication",
+      "index": 14,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "10e74be3280218a7f9f2855ec1cd4eb3b5f4cd0bc4466c407ab877f2a36ee2c0"
+    },
+    {
+      "case": "R015",
+      "group": "replication",
+      "index": 15,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c6baf3b96c4371d0b5a854964f3629d8623db749301b53a7d8b3ae196a1e8706"
+    },
+    {
+      "case": "R016",
+      "group": "replication",
+      "index": 16,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bb324d02bef9cb21b816ad1a1017eab9d15aa0683bb24741b5c9c7c6e1b3da21"
+    },
+    {
+      "case": "R017",
+      "group": "replication",
+      "index": 17,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "da17b77646041869cd839df539f0c2185db6381e92d8744c2a977630ed3602d0"
+    },
+    {
+      "case": "R018",
+      "group": "replication",
+      "index": 18,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "4e37f345afcdc2580a9eee7f804b6fe0fa92b975549144dcaaf6a6da26042ff6"
+    },
+    {
+      "case": "R019",
+      "group": "replication",
+      "index": 19,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "2e2632351ebcdd2bd6e5e3b9c09fcee3e139438bc4663742fda7adfb8a8f09c8"
+    },
+    {
+      "case": "R020",
+      "group": "replication",
+      "index": 20,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "7b88c14c79fdcb9cfc8d51f29a59bc3987e2cca568aaf604c3e86efc2350ca46"
+    },
+    {
+      "case": "R021",
+      "group": "replication",
+      "index": 21,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8e8702b6054a2c8217e7ed36b1c1ca95ef310c67048a15285b238288a2c22a67"
+    },
+    {
+      "case": "R022",
+      "group": "replication",
+      "index": 22,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8575068d3fb744128b1030d2da588ef1c3550b9586d22c1c71fb3acd12884743"
+    },
+    {
+      "case": "R023",
+      "group": "replication",
+      "index": 23,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b642e24bd73f319952942d6aa131af66918524ed35fd74dc292d2325faaa88d0"
+    },
+    {
+      "case": "R024",
+      "group": "replication",
+      "index": 24,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "9e5f3e2428790ba10166e1ea6fb0969f24b5fa6df5fed92b6204dae2a6c456f0"
+    },
+    {
+      "case": "R025",
+      "group": "replication",
+      "index": 25,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "5c5a455b0feae2c74f0eda806cdae2c3c4cdcbb00eb25a70702a7658ebf95b79"
+    },
+    {
+      "case": "R026",
+      "group": "replication",
+      "index": 26,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "db9f19d1fae68767c9c1c0e7985c5bc27e36b6436e1bac5729d2d7656522acdf"
+    },
+    {
+      "case": "R027",
+      "group": "replication",
+      "index": 27,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "97be4737a99bd15083030ad80a7db3b0c12e13f9a7fff61a281ac1ae5b496db2"
+    },
+    {
+      "case": "R028",
+      "group": "replication",
+      "index": 28,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "988528b9ec3f617f9b2434a2196f647ec9c9bb93a499329f4e6410e92ff27090"
+    },
+    {
+      "case": "R029",
+      "group": "replication",
+      "index": 29,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8da89ebb702307d3b208995949ca3418f121151d7d347c201ff5a068441ed4a7"
+    },
+    {
+      "case": "R030",
+      "group": "replication",
+      "index": 30,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bd2a55de0717934c13ddeb825037b18637a430595fa1f169f4362c9e57181f32"
+    },
+    {
+      "case": "R031",
+      "group": "replication",
+      "index": 31,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "676eb6833c5839dfe30568df4734e369a69bcdc5142d04c9daeec7af86cefa55"
+    },
+    {
+      "case": "R032",
+      "group": "replication",
+      "index": 32,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8e011a8257d762f954ea9ea37c58169cc77c9eba03e9421857ce4f7be939f92e"
+    },
+    {
+      "case": "R033",
+      "group": "replication",
+      "index": 33,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b419c64353bd06b7bca4ddcf65c276b4a54b82e2c475ca2a3ea7b31ba2b7d20b"
+    },
+    {
+      "case": "R034",
+      "group": "replication",
+      "index": 34,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "7f0dcd71d1d5641c73d08a3a09b81bd3c039d7d2a4cd09cf893768ab6cfe37e1"
+    },
+    {
+      "case": "R035",
+      "group": "replication",
+      "index": 35,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "a09abf4cad6860188f8016252737c518a3a50f19752a199f8b240aefa65eb777"
+    },
+    {
+      "case": "R036",
+      "group": "replication",
+      "index": 36,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "99bade0563746ef016c313c1d8b03d00df1f0bab52d968367bdb398426c43d1a"
+    },
+    {
+      "case": "R037",
+      "group": "replication",
+      "index": 37,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "83422390b57894b408e947a75f7534dbb458766dd1a1f8c92110a770019534f5"
+    },
+    {
+      "case": "R038",
+      "group": "replication",
+      "index": 38,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "d20a6a329b27f6097f8953a54ab726b07b6515a1ba320386e38664385360b1d2"
+    },
+    {
+      "case": "R039",
+      "group": "replication",
+      "index": 39,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "f78da417c6efc83f4718293504d06446de2115e05b7b070a6516a4461e0cb30f"
+    },
+    {
+      "case": "R040",
+      "group": "replication",
+      "index": 40,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "7d0166d9dc7be6aa01f2b2fbe8b842f73a0eec0230874538748038716459fe8e"
+    },
+    {
+      "case": "R041",
+      "group": "replication",
+      "index": 41,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b0ae566b822ec12bee56e9f3ad6e746cfb07606340b93112cb78d327d7147d21"
+    },
+    {
+      "case": "R042",
+      "group": "replication",
+      "index": 42,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b39bc8f129207aa487dd84d18c677640b22aab92584781add1bbe8c47e1abd53"
+    },
+    {
+      "case": "R043",
+      "group": "replication",
+      "index": 43,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "aaee06febe77cad8f2cdcecb120c228d6b542bd853e48e104e7636847b22eeb0"
+    },
+    {
+      "case": "R044",
+      "group": "replication",
+      "index": 44,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b1bc35e74fd686fe59ed8dace9abcb5fe86c8e41860780423733713121109b84"
+    },
+    {
+      "case": "R045",
+      "group": "replication",
+      "index": 45,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "f59b928ac20b5b98adfffc1dc40f5c98e6c4563ae95e8a571a87498d8eef3d91"
+    },
+    {
+      "case": "R046",
+      "group": "replication",
+      "index": 46,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "9b9cddf5de6d926668808310d4e7cb3dfa3965e83d8a7b6ec4a94f4558a498a3"
+    },
+    {
+      "case": "R047",
+      "group": "replication",
+      "index": 47,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e1d61ba2ac79a55be8474dbe9df9b6c098979beb08db86a85b5e8279111d882f"
+    },
+    {
+      "case": "R048",
+      "group": "replication",
+      "index": 48,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bc9d0f3ba9a9b1dbc2c89eccfe762e82064348c06a4a107af849ce7eae98a2c8"
+    },
+    {
+      "case": "R049",
+      "group": "replication",
+      "index": 49,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "9f4ac4419b9fb5faad92c373acfeeaa7a8ad1d41890d83b3d0a7af41e0ce2739"
+    },
+    {
+      "case": "R050",
+      "group": "replication",
+      "index": 50,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bd253265c0a1c3098077a29774fa54bf1c2344a2d96ddbdf2e33b60226895e25"
+    },
+    {
+      "case": "R051",
+      "group": "replication",
+      "index": 51,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c02ad48cf5fc21bc3c5b6ab8a83a48caa00a2add254e30766c85f3ecb67a0db7"
+    },
+    {
+      "case": "R052",
+      "group": "replication",
+      "index": 52,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "cc76ad469b8fc98b696f285127fc4c9765c712ac6e1990443b00c9015ee063c7"
+    },
+    {
+      "case": "R053",
+      "group": "replication",
+      "index": 53,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "f47614c54525c4a9541402bd48fdbedfc9b1836e3dc5aa7d90d5a01d5d9cab1c"
+    },
+    {
+      "case": "R054",
+      "group": "replication",
+      "index": 54,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8f700ea3cf1fd5d2dec8b74d821174e00296dae21d8663128063cb3ca8543314"
+    },
+    {
+      "case": "R055",
+      "group": "replication",
+      "index": 55,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "f4defd3b5a8f2b09a19e94eb6ae6153b4d401e7916e4b7681c72c8eb4340dbf1"
+    },
+    {
+      "case": "R056",
+      "group": "replication",
+      "index": 56,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "38899c456305cad9b6591898de3c9cb07b3e949254c44ed564ccef98f2fc5fd0"
+    },
+    {
+      "case": "R057",
+      "group": "replication",
+      "index": 57,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8608e681e94d8cb88911e72bed970dbf87055a3d11b7e7860608e3144936b8e9"
+    },
+    {
+      "case": "R058",
+      "group": "replication",
+      "index": 58,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "9c23c3265587b121eb0a6c6bf070220e7fe21d8c34cd2b0cddf17652de85b1d8"
+    },
+    {
+      "case": "R059",
+      "group": "replication",
+      "index": 59,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "aeee32f564f2d35db0183588cb36899fbef11ba8774c39171a3b1cb84ac72f36"
+    },
+    {
+      "case": "R060",
+      "group": "replication",
+      "index": 60,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "214604142ded6a897cbe4280840c9a4ad392b896a019fabc1c498b2b7238d342"
+    },
+    {
+      "case": "R061",
+      "group": "replication",
+      "index": 61,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "6fe237023826dd0a4004d4fb16a171808abc4efa6108897739c18e9e6e25ba8b"
+    },
+    {
+      "case": "R062",
+      "group": "replication",
+      "index": 62,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c9cfab8f850b9577a3db6f2dfe84183f550ba893fd1fe5ae579fdc13c6e271f9"
+    },
+    {
+      "case": "R063",
+      "group": "replication",
+      "index": 63,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "263cce2d9032cfc5f1c1f259f5353f91dbadc1ac848a8fc8687752e8cb75f76f"
+    },
+    {
+      "case": "R064",
+      "group": "replication",
+      "index": 64,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "769b7c231be18d6cd62d755c6674ac1ec157d85cf01c3f6f5cdef31ffaf17017"
+    },
+    {
+      "case": "R065",
+      "group": "replication",
+      "index": 65,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "83f2a1eb7aa67bb8e0b1de829e33078917088d814eb61d0097825b9333272e9d"
+    },
+    {
+      "case": "R066",
+      "group": "replication",
+      "index": 66,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b73b12cc9fe4ece074bc511fe3eb2deca4aed848eafd524bc2deaea433ffc944"
+    },
+    {
+      "case": "R067",
+      "group": "replication",
+      "index": 67,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "64356ee92e4de1bfde44206d1abb6edfb735807248a308dee00ea3d327866ebd"
+    },
+    {
+      "case": "R068",
+      "group": "replication",
+      "index": 68,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b5a710921421d641c41cb4c6f39806c9123ac78dc89bec9f9ff8d3550889af41"
+    },
+    {
+      "case": "R069",
+      "group": "replication",
+      "index": 69,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "1e1009f389cf1c1ac92753b1d8f3b137b6dda8f4c50b8e8f440282068bde02b3"
+    },
+    {
+      "case": "R070",
+      "group": "replication",
+      "index": 70,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "619e434b51d06096d288ef09218ee624fe6ec39312ec753726517b853ba035ac"
+    },
+    {
+      "case": "R071",
+      "group": "replication",
+      "index": 71,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "6c00d2e236f64edbfd52eaf73487cdf7a6014a9bca7f88424d48041d230e237e"
+    },
+    {
+      "case": "R072",
+      "group": "replication",
+      "index": 72,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bea1c8b1fb6eb428a6cf8ad7a24ae1b05dbf26bb84f4d7f5239578128a14c05a"
+    },
+    {
+      "case": "R073",
+      "group": "replication",
+      "index": 73,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "426d888bf1012e162ae4ff46cbaa4ac16890b6080d17643a3fedbf361ef9a5be"
+    },
+    {
+      "case": "R074",
+      "group": "replication",
+      "index": 74,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "3c6e2fa34ac42897e13bb781d6c14b900d12f8d4b07bd76869a67cf51b53d128"
+    },
+    {
+      "case": "R075",
+      "group": "replication",
+      "index": 75,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "be85154768018a5c757fe311075a8833ed8f1c77aa7ba5cdf18f3b1c49759894"
+    },
+    {
+      "case": "R076",
+      "group": "replication",
+      "index": 76,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "f996af3cc5d5fd5cb9670d90dc294e5f4d92c2d35ea0618fa1b07fe448c127a3"
+    },
+    {
+      "case": "R077",
+      "group": "replication",
+      "index": 77,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "d27345d7ae747effb6c8c5f1919ed474a591d1e46fe1b2804cd32765590e6248"
+    },
+    {
+      "case": "R078",
+      "group": "replication",
+      "index": 78,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "2012244be7d242fb6da540cd57b108cd31b972cc6c1408e4d4a317698df10318"
+    },
+    {
+      "case": "R079",
+      "group": "replication",
+      "index": 79,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "676b19de110eb77b68c2ec827ddeae2766e423fb15fda26a819b844d9c53ebaf"
+    },
+    {
+      "case": "R080",
+      "group": "replication",
+      "index": 80,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "ade2b9ef68b4cc4bacada0725f2d37953e90edda3480d89ad7c37f176d962eb9"
+    },
+    {
+      "case": "R081",
+      "group": "replication",
+      "index": 81,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "da53913561b8c465d33a6d4617515a04b3b6710c87e16397fe27b4bc680ac029"
+    },
+    {
+      "case": "R082",
+      "group": "replication",
+      "index": 82,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "86e47a1864e10a44b601efa5f0341c7733d97ab6833aae9db563f5d1ec935279"
+    },
+    {
+      "case": "R083",
+      "group": "replication",
+      "index": 83,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e90682b42985da0fa40dcc8770b3f27c89ebfc4428a2f4d3dc2380b881137db3"
+    },
+    {
+      "case": "R084",
+      "group": "replication",
+      "index": 84,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c05a2424f07b4daa0b1c1fc47e5c6755218d9f1a5552feb78786e70cba356b1b"
+    },
+    {
+      "case": "R085",
+      "group": "replication",
+      "index": 85,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "b4384c0172002d6af6752726296234399d7b1f69382a9aca647f3b491f7d2610"
+    },
+    {
+      "case": "R086",
+      "group": "replication",
+      "index": 86,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e0d6571e5c57f625116033412ce34ffda594691d0192bc6c50d71384d7ef09ed"
+    },
+    {
+      "case": "R087",
+      "group": "replication",
+      "index": 87,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "ac9c36957e1b6c470a8746297d5472fc61936320d04aef41e5bcbc0f42cb40ac"
+    },
+    {
+      "case": "R088",
+      "group": "replication",
+      "index": 88,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "074a8d2b6fd5118d790851a7cfdf26fca8741393a13d0625f4fb6aa695dbee36"
+    },
+    {
+      "case": "R089",
+      "group": "replication",
+      "index": 89,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c91acbdc1d5c10eb5af2b878ab9b6030a45f3bd3202c9c077997d0ef307210ef"
+    },
+    {
+      "case": "R090",
+      "group": "replication",
+      "index": 90,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "7d45c59ccb3de22fc9e9cf88fd02bfbc1047f7d64f4337facb89f6562116d73d"
+    },
+    {
+      "case": "R091",
+      "group": "replication",
+      "index": 91,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "986902cf1b5e1165f0a735b6722fcace5740ab17c097f2056386a07c3ce08b4a"
+    },
+    {
+      "case": "R092",
+      "group": "replication",
+      "index": 92,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "a36514b8282b1506e133f443f7167d3be4c6a0c4768d09f97e7f7d571fdf7ab6"
+    },
+    {
+      "case": "R093",
+      "group": "replication",
+      "index": 93,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "bf77c2a7c94a9a4172682734906053127e550d1f611800e1178c8c83ccba677e"
+    },
+    {
+      "case": "R094",
+      "group": "replication",
+      "index": 94,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "fc5bc712ddc3410b2e415903599e5b1ab32b89894904dac6733c16a156c0b652"
+    },
+    {
+      "case": "R095",
+      "group": "replication",
+      "index": 95,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "538bce47820071ca067fad2becdda26af512a214f8142624a34636d9937ff2eb"
+    },
+    {
+      "case": "R096",
+      "group": "replication",
+      "index": 96,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "ca5e873632d6e041b82ddc78edac76f624619b17727c6a6befac0c46e495d95b"
+    },
+    {
+      "case": "R097",
+      "group": "replication",
+      "index": 97,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "3d7a4c4b5486ab7ccc8a9e0e56262b53fd38e1d082ad63bde314ab53de55b102"
+    },
+    {
+      "case": "R098",
+      "group": "replication",
+      "index": 98,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e1476f03de4dd9bdc50d85785e781d0bba313c8e178b8b45f9d5e99861ab4388"
+    },
+    {
+      "case": "R099",
+      "group": "replication",
+      "index": 99,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "60978c1894b75002b82fc4dba16b10bc887694e1ca62274a9bceceb70b9eb6ca"
+    },
+    {
+      "case": "R100",
+      "group": "replication",
+      "index": 100,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "5341c310ef4b249d2d7e9e5a9ffbc8a58fee00dab3607e2f3920c09d4326d24d"
+    }
+  ]
+}

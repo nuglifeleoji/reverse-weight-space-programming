@@ -1,0 +1,66 @@
+{
+  "case": "leaky-05",
+  "group": "leaky",
+  "index": 5,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "leaky",
+  "prompt_digest": "94f12149764401a7f0ae65363a42065668db3204d1789aa9c18a9786a9a38508",
+  "started": "2026-12-30T01:19:23.053087+00:00",
+  "status": "received",
+  "events": [
+    {
+      "type": "thread.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "turn.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "agent_message",
+      "severity": null,
+      "phase": "final_answer",
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": {
+        "input_tokens": 10388,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6662,
+        "reasoning_output_tokens": 6569
+      }
+    }
+  ],
+  "exit_code": 0,
+  "answer_digest": "662861eaaec101b7800fdb61b3a0cf1a0dd31c27de80f33c511e90dd13c9fb3e",
+  "finished": "2026-12-30T01:22:10.495134+00:00",
+  "seconds": 167.438
+}

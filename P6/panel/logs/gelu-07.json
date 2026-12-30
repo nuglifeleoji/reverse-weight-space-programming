@@ -1,0 +1,15 @@
+{
+  "case": "gelu-07",
+  "group": "gelu",
+  "index": 7,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "gelu",
+  "prompt_digest": "379ca5d02701674cf137920b716730156fd9ee46bc153128fe43affd05ab54a7",
+  "started": "2026-12-30T01:23:40.311743+00:00",
+  "status": "timeout",
+  "events": [],
+  "finished": "2026-12-30T01:38:40.425580+00:00",
+  "seconds": 900.108
+}

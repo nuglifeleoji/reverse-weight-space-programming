@@ -1,0 +1,15 @@
+{
+  "case": "tanh-05",
+  "group": "tanh",
+  "index": 5,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "tanh",
+  "prompt_digest": "b5499e6fbee50496c60d7e02648e6e33d2faca547fd40be1f850dc8e716da47f",
+  "started": "2026-12-30T01:20:18.014012+00:00",
+  "status": "timeout",
+  "events": [],
+  "finished": "2026-12-30T01:35:18.066670+00:00",
+  "seconds": 900.049
+}

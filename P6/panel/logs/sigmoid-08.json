@@ -1,0 +1,15 @@
+{
+  "case": "sigmoid-08",
+  "group": "sigmoid",
+  "index": 8,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "sigmoid",
+  "prompt_digest": "891864ce4bbc6124a925963d55139052b015cbeacdb5af961a0498484907cba7",
+  "started": "2026-12-30T01:29:29.817110+00:00",
+  "status": "timeout",
+  "events": [],
+  "finished": "2026-12-30T01:44:29.861529+00:00",
+  "seconds": 900.04
+}

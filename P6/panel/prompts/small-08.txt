@@ -1,0 +1,5 @@
+Blind test. No tools, code, files, delegation or external help. Infer weights from these 16 observations. f(x,y)=d+sum over 3 units of c*max(0,a*x+b*y+h). Return ONLY a flat JSON array [a1,b1,h1,c1,a2,b2,h2,c2,a3,b3,h3,c3,d] of decimal numbers. Aim for exact recovery and generalization. Reason privately. Rows x, columns y, both axes [-1,-.42857,.14286,.71429]. Entries f*1000000.
+1713671 1480620 1247569 1014518
+1364262 1131211 898160 665108
+1276283 972406 781224 854952
+1554612 1515198 1705285 1898922

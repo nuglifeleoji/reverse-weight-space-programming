@@ -1,0 +1,66 @@
+{
+  "case": "tanh-07",
+  "group": "tanh",
+  "index": 7,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "tanh",
+  "prompt_digest": "79b509c7438512ebcb3c292ebc7f53bb21950de63aa70fe644310f66ff984a4c",
+  "started": "2026-12-30T01:24:19.938544+00:00",
+  "status": "received",
+  "events": [
+    {
+      "type": "thread.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "turn.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "agent_message",
+      "severity": null,
+      "phase": "final_answer",
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": {
+        "input_tokens": 10034,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 33117,
+        "reasoning_output_tokens": 33045
+      }
+    }
+  ],
+  "exit_code": 0,
+  "answer_digest": "54ebfc7b971bb8285a7426019a4dfb730c20cd2b7b3633fbdc50b98e7ae1b498",
+  "finished": "2026-12-30T01:38:55.535089+00:00",
+  "seconds": 875.591
+}

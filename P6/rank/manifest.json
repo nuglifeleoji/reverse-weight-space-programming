@@ -1,0 +1,246 @@
+{
+  "commitment": "bc0d62f047533c7298b5631769c0d3384e20cfa787252f808d29921939d8cc72",
+  "numpy": "2.5.2",
+  "cases": [
+    {
+      "case": "A01",
+      "group": "rank_a",
+      "index": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "527471fbe79b1a72a9e9addea0c333f26fec5765b89a780372990c04f6069e23"
+    },
+    {
+      "case": "B01",
+      "group": "rank_b",
+      "index": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8f85208a46f65b6191d449c4633162415e32c64847bd867244ca3a5d9ef07461"
+    },
+    {
+      "case": "B02",
+      "group": "rank_b",
+      "index": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "066fa3db51edfe79a2791461f10466de0a8808c72447c0bb32c2ef060618680f"
+    },
+    {
+      "case": "A02",
+      "group": "rank_a",
+      "index": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8be07eec92b2fd9421d3106bad7c4fbcd9c5aba36e200477767eba3be7d22680"
+    },
+    {
+      "case": "A03",
+      "group": "rank_a",
+      "index": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "2e5acfd063cb877e5f1f535f2b583f95952ee1f868606800516f69d80a3fc417"
+    },
+    {
+      "case": "B03",
+      "group": "rank_b",
+      "index": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e072ce7eedee86d4293df748a06328edf41d110e93d2029bd5a20fdb4aec09b7"
+    },
+    {
+      "case": "B04",
+      "group": "rank_b",
+      "index": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "8a8d578a6523e635bbc90b090c3bdaf8882add47485a8cb9561470c01cce1834"
+    },
+    {
+      "case": "A04",
+      "group": "rank_a",
+      "index": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "2b8f4fb232e47ab3b814c66690b81a2605f6cdec03d99acce6afd46964d083a4"
+    },
+    {
+      "case": "A05",
+      "group": "rank_a",
+      "index": 5,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "1342ed332ca07eb691190cbac6ea29e724518297529d16d82ca1aae8bbcc577e"
+    },
+    {
+      "case": "B05",
+      "group": "rank_b",
+      "index": 5,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "0c3cc663070207ccf654bf064dc98b557183e43e4f11818160e58422add721c3"
+    },
+    {
+      "case": "B06",
+      "group": "rank_b",
+      "index": 6,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "eff31418a8aadb78720b957405bf4dfe774801f3aa93129fdb70fa8d5b872dcc"
+    },
+    {
+      "case": "A06",
+      "group": "rank_a",
+      "index": 6,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e3f33e3be0b8433b12a3bc3746b0352f86a10379385e52ada8af6af6636ac1ae"
+    },
+    {
+      "case": "A07",
+      "group": "rank_a",
+      "index": 7,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "e1dc08fa58c8f832ae0a09a6f35b697cf1444e0d7dd3bb8a657681fea941cd9b"
+    },
+    {
+      "case": "B07",
+      "group": "rank_b",
+      "index": 7,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "498c771df730eaa63a294cde7351c64db558b841bf0f3560b2d4cf819f288427"
+    },
+    {
+      "case": "B08",
+      "group": "rank_b",
+      "index": 8,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "d6a7c002db924610a6b2718aaabede588e2b75408e20ce37d423777f3cc1ace6"
+    },
+    {
+      "case": "A08",
+      "group": "rank_a",
+      "index": 8,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "1ef0e3903d11e1518d536b1ad735824949670b416450ba6c4bb85e85b0ee9262"
+    },
+    {
+      "case": "A09",
+      "group": "rank_a",
+      "index": 9,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c1f1a2f95ae771ec3ce7944fb2c04870d575427c68e462bb7d891aeeec3721c1"
+    },
+    {
+      "case": "B09",
+      "group": "rank_b",
+      "index": 9,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "6185ec67daf8a09a9aef9af001ceefbbebcf942c9f96a0448f5298e6c7a7cd91"
+    },
+    {
+      "case": "B10",
+      "group": "rank_b",
+      "index": 10,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "a03c9047328e0c6420415542062d512ded236c576191b3fe89820def0cf64203"
+    },
+    {
+      "case": "A10",
+      "group": "rank_a",
+      "index": 10,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "4cf44ddd6f49e0655da5cea6619ed7fbbff73ba4f0615ae790ddea851e734f8e"
+    },
+    {
+      "case": "A11",
+      "group": "rank_a",
+      "index": 11,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "c48e30baee97dd8f9f693bab967e0439f48df66e0e9010ed93395c4e6fac42a2"
+    },
+    {
+      "case": "B11",
+      "group": "rank_b",
+      "index": 11,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "55e1be36f6484505faf227b1bf860baf05ea9a3a7b417e8f260d833ca2474ae1"
+    },
+    {
+      "case": "B12",
+      "group": "rank_b",
+      "index": 12,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "795c49ea7a91fbdc7e0e25da22a83a3f442df5c9af40d4bcd0f223cc9db357dd"
+    },
+    {
+      "case": "A12",
+      "group": "rank_a",
+      "index": 12,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 3,
+      "activation": "relu",
+      "prompt_digest": "3ad5e527dd4b187ad4e04076e080b63e92db3aa8b0b639eb05849887ec92c659"
+    }
+  ]
+}

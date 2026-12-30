@@ -1,0 +1,3 @@
+# P2 · Width stress test
+
+Decision taken before scoring P1, after some ungraded answers. Use three fresh teachers, six ReLUs (25 numbers), the same teacher family, same ordered 8×8 grid, precision and held-out metrics as G. Increase the number of hidden units while holding the observation count fixed. One fresh high-effort context per teacher. No retries, no feedback. Withhold the seed from the shared filesystem until all three submissions are recorded. Score all three regardless of P1 outcome. Use the same pass rule and alignment, with 720 permutations. Include Adam with the correct width, omit the specialized three-hinge algorithm. Treat this as a stress test, not a paired estimate of how accuracy scales with width. No model selection or hypothesis test.

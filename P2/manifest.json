@@ -1,0 +1,12 @@
+{
+  "n": 3,
+  "width": 6,
+  "arms": "G",
+  "numpy": "2.5.2",
+  "commitment": "edd1ed8291457013460244b88b8e20b3f90cbcb1670479f6199aa7511b96e28a",
+  "prompts": {
+    "G01": "7e4b4bc6c41437d3df77ea87b8395d280890c322565943262c8336a1ad6bd91c",
+    "G02": "b555aca31157ee92fb0070301b92011bf71b5f8bec662e4ad226fb510e4b7fd8",
+    "G03": "3344a98b9c944ffac7be917a8b1526709bbbd2b21a429e3b3b1759152166013d"
+  }
+}

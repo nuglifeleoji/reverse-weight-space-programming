@@ -1,0 +1,3 @@
+# P3 · Exploratory effort comparison
+
+After scoring P1, repeat all six G prompts verbatim with six fresh low-effort contexts. Keep the same answer format, one attempt, no tools and the same scores. This uses the same six teachers and is explicitly post hoc. The only requested runtime change is reasoning effort. Low effort may still include substantial computation. The runtime exposes neither realized token budgets nor an independently verifiable model snapshot here. Because P1 is now on disk, the no-file instruction matters. Do not treat this as new independent teachers or as a test of zero reasoning.

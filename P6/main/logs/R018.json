@@ -1,0 +1,66 @@
+{
+  "case": "R018",
+  "group": "replication",
+  "index": 18,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "relu",
+  "prompt_digest": "4e37f345afcdc2580a9eee7f804b6fe0fa92b975549144dcaaf6a6da26042ff6",
+  "started": "2026-12-30T00:47:12.837235+00:00",
+  "status": "received",
+  "events": [
+    {
+      "type": "thread.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "turn.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "agent_message",
+      "severity": null,
+      "phase": "final_answer",
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": {
+        "input_tokens": 10420,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12678,
+        "reasoning_output_tokens": 12599
+      }
+    }
+  ],
+  "exit_code": 0,
+  "answer_digest": "32fc77752d0e6e0b055c02b6c29c36dd8b58d27ec42adc74572ef205a9bc6d73",
+  "finished": "2026-12-30T00:53:29.711327+00:00",
+  "seconds": 376.869
+}

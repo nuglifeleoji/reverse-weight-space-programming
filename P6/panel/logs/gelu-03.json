@@ -1,0 +1,66 @@
+{
+  "case": "gelu-03",
+  "group": "gelu",
+  "index": 3,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "gelu",
+  "prompt_digest": "c495d6294abad1e999204f1f1ebcb0a885ed93e557dc4a23436e7044a8481099",
+  "started": "2026-12-30T01:08:00.374627+00:00",
+  "status": "received",
+  "events": [
+    {
+      "type": "thread.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "error",
+      "severity": "warning",
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "turn.started",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": null
+    },
+    {
+      "type": "item.completed",
+      "item": "agent_message",
+      "severity": null,
+      "phase": "final_answer",
+      "usage": null
+    },
+    {
+      "type": "turn.completed",
+      "item": null,
+      "severity": null,
+      "phase": null,
+      "usage": {
+        "input_tokens": 10377,
+        "cached_input_tokens": 6656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 32901,
+        "reasoning_output_tokens": 32819
+      }
+    }
+  ],
+  "exit_code": 0,
+  "answer_digest": "8e6cf12a8520ddfb46f1a7d41cdc89eb85293128d0699a54c3e235be4a164aae",
+  "finished": "2026-12-30T01:21:54.076243+00:00",
+  "seconds": 833.695
+}

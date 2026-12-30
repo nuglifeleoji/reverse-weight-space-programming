@@ -1,0 +1,13 @@
+{
+  "records": 244,
+  "scored": 215,
+  "single_turn_logs": 215,
+  "unlogged": 0,
+  "unsuccessful_logs": 29,
+  "flagged_failed_logs": [],
+  "manifest_sha256": {
+    "main": "38a783c6c1bff9c45511a14b2b08776f6bd90724de1cdb5d373f257fdae01272",
+    "rank": "a5aac77b0f65268f016be96a7c6065064bb1d652e7515aa5ad29b420622b7e90",
+    "panel": "239cad345689f90f15cb31ce098af9029ec2f03377f993c6a67806320a1abfed"
+  }
+}

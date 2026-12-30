@@ -1,0 +1,472 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 812" font-family="system-ui,sans-serif" fill="#192c40">
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<text x="28" y="39" font-size="24" font-weight="700">Did the model find the hinges?</text>
+<text x="28" y="68" font-size="15">Each panel spans [−1, 1]². Dots show observations. Lines mark zero preactivation.</text>
+<path d="M28 94h38" stroke="#127b79" stroke-width="4"/>
+<text x="76" y="99" font-size="15">Target</text>
+<path d="M166 94h38" stroke="#c3411f" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="214" y="99" font-size="15">Guess</text>
+<text x="335" y="99" font-size="15">ε = relative parameter error after alignment</text>
+<g transform="translate(30,145)">
+<text font-size="16" font-weight="650">Grid · 01</text>
+<text x="270" text-anchor="end" font-size="15">ε = 4.09e-07</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M128.105 270.000L190.639 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 47.049L270.000 219.447" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 66.270L270.000 246.550" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 66.270L270.000 246.550" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 47.049L270.000 219.447" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M128.105 270.000L190.639 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 9.29e-07  ·  Pass</text>
+</g>
+<g transform="translate(350,145)">
+<text font-size="16" font-weight="650">Grid · 02</text>
+<text x="270" text-anchor="end" font-size="15">ε = 0.98</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M0.000 86.405L270.000 188.882" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 45.186L179.321 270.000" stroke="#127b79" stroke-width="4"/>
+<path d="M44.058 270.000L249.774 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 86.405L270.000 188.882" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 45.186L179.321 270.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M44.058 270.000L249.774 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 0.454  ·  Fail</text>
+</g>
+<g transform="translate(670,145)">
+<text font-size="16" font-weight="650">Grid · 03</text>
+<text x="270" text-anchor="end" font-size="15">ε = 0.99</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M0.000 191.989L187.838 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M244.991 270.000L66.996 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M145.503 270.000L123.283 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 191.988L187.837 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M145.503 270.000L123.283 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M244.991 270.000L66.997 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 1.18  ·  Fail</text>
+</g>
+<g transform="translate(30,484)">
+<text font-size="16" font-weight="650">Grid · 04</text>
+<text x="270" text-anchor="end" font-size="15">ε = 0.873</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M0.000 171.518L270.000 50.904" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 168.345L270.000 126.883" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 68.685L270.000 95.596" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 168.345L270.000 126.883" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 171.518L270.000 50.903" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 68.685L270.000 95.595" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 0.342  ·  Fail</text>
+</g>
+<g transform="translate(350,484)">
+<text font-size="16" font-weight="650">Grid · 05</text>
+<text x="270" text-anchor="end" font-size="15">ε = 1.77e-06</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M60.917 270.000L270.000 57.030" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 67.227L270.000 261.358" stroke="#127b79" stroke-width="4"/>
+<path d="M184.155 270.000L52.711 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M184.155 270.000L52.711 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M60.917 270.000L270.000 57.029" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 67.227L270.000 261.357" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 2.42e-06  ·  Pass</text>
+</g>
+<g transform="translate(670,484)">
+<text font-size="16" font-weight="650">Grid · 06</text>
+<text x="270" text-anchor="end" font-size="15">ε = 4.22e-06</text>
+<g transform="translate(0,14)"><rect width="270" height="270" fill="white" stroke="#c3cdd5"/>
+<circle cx="0.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="0.00" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="38.57" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="77.14" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="115.71" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="154.29" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="192.86" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="231.43" cy="0.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="270.00" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="231.43" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="192.86" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="154.29" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="115.71" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="77.14" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="38.57" r="2" fill="#b3bfca"/>
+<circle cx="270.00" cy="0.00" r="2" fill="#b3bfca"/>
+<path d="M0.000 193.821L270.000 164.843" stroke="#127b79" stroke-width="4"/>
+<path d="M78.470 270.000L125.895 0.000" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 71.001L270.000 184.744" stroke="#127b79" stroke-width="4"/>
+<path d="M0.000 71.000L270.000 184.745" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M0.000 193.820L270.000 164.842" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M78.470 270.000L125.895 0.000" stroke="#c3411f" stroke-width="2.5" stroke-dasharray="7 4"/>
+</g>
+<text y="306" font-size="14">Test RMSE 1.1e-06  ·  Pass</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 619" fill="#17303b" font-family="system-ui,sans-serif">
+<title>Changing one observation in paired network recovery</title>
+<rect width="980" height="619" fill="#fafaf6"/>
+<text x="38" y="46" font-weight="700" font-size="26">Changing just one of 65 observations</text>
+<text x="38" y="77" font-size="16">Aligned weight error by teacher, log scale. Smaller values indicate closer recovery.</text>
+<circle cx="45" cy="111" r="6" fill="#aa491c"/><text x="60" y="117" font-size="16">A · ambiguity remains</text>
+<path d="M296 103l8 8 -8 8 -8 -8Z" fill="#00685d"/><text x="312" y="117" font-size="16">B · separates candidates</text>
+<rect x="84" y="138" width="578.5714285714286" height="408" fill="#e1f1ea"/>
+<text x="672.5714285714286" y="118" font-size="15" font-weight="600">1% threshold</text>
+<path d="M84.0 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="84.0" y="572" text-anchor="middle" font-size="14">1e-05%</text>
+<path d="M199.71428571428572 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="199.71428571428572" y="572" text-anchor="middle" font-size="14">0.0001%</text>
+<path d="M315.42857142857144 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="315.42857142857144" y="572" text-anchor="middle" font-size="14">0.001%</text>
+<path d="M431.1428571428571 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="431.1428571428571" y="572" text-anchor="middle" font-size="14">0.01%</text>
+<path d="M546.8571428571429 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="546.8571428571429" y="572" text-anchor="middle" font-size="14">0.1%</text>
+<path d="M662.5714285714286 138V546" stroke="#24414b" stroke-width="1.25"/>
+<text x="662.5714285714286" y="572" text-anchor="middle" font-size="14">1%</text>
+<path d="M778.2857142857142 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="778.2857142857142" y="572" text-anchor="middle" font-size="14">10%</text>
+<path d="M894.0 138V546" stroke="#c6d3d4" stroke-width="1.25"/>
+<text x="894.0" y="572" text-anchor="middle" font-size="14">100%</text>
+<text x="38" y="162" font-size="14">01</text>
+<path d="M806.4913781170378 157H269.9423974822725" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="806.4913781170378" cy="157" r="6" fill="#aa491c"><title>A 17.52882%</title></circle>
+<path d="M269.9423974822725 149l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00040%</title></path>
+<text x="38" y="195" font-size="14">02</text>
+<path d="M796.6359154691487 190H186.48048598943768" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="796.6359154691487" cy="190" r="6" fill="#aa491c"><title>A 14.40728%</title></circle>
+<path d="M186.48048598943768 182l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00008%</title></path>
+<text x="38" y="228" font-size="14">03</text>
+<path d="M755.9671783177841 223H633.0300411778832" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="755.9671783177841" cy="223" r="6" fill="#aa491c"><title>A 6.41392%</title></circle>
+<path d="M633.0300411778832 215l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.55553%</title></path>
+<text x="38" y="261" font-size="14">04</text>
+<path d="M772.5748463218757 256H279.72771649218384" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="772.5748463218757" cy="256" r="6" fill="#aa491c"><title>A 8.92579%</title></circle>
+<path d="M279.72771649218384 248l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00049%</title></path>
+<text x="38" y="294" font-size="14">05</text>
+<path d="M663.4559484926698 289H281.2679614109326" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="663.4559484926698" cy="289" r="6" fill="#aa491c"><title>A 1.01776%</title></circle>
+<path d="M281.2679614109326 281l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00051%</title></path>
+<text x="38" y="327" font-size="14">06</text>
+<path d="M827.0738844333433 322H240.06482826260185" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="827.0738844333433" cy="322" r="6" fill="#aa491c"><title>A 26.40135%</title></circle>
+<path d="M240.06482826260185 314l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00022%</title></path>
+<text x="38" y="360" font-size="14">07</text>
+<path d="M736.1249940828193 355H313.15984897739554" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="736.1249940828193" cy="355" r="6" fill="#aa491c"><title>A 4.32164%</title></circle>
+<path d="M313.15984897739554 347l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00096%</title></path>
+<text x="38" y="393" font-size="14">08</text>
+<path d="M773.0405726868125 388H816.410956721773" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="773.0405726868125" cy="388" r="6" fill="#aa491c"><title>A 9.00890%</title></circle>
+<path d="M816.410956721773 380l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 21.35391%</title></path>
+<text x="38" y="426" font-size="14">09</text>
+<path d="M706.3163811710116 421H174.28348424997006" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="706.3163811710116" cy="421" r="6" fill="#aa491c"><title>A 2.38805%</title></circle>
+<path d="M174.28348424997006 413l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00006%</title></path>
+<text x="38" y="459" font-size="14">10</text>
+<path d="M725.7248329133243 454H757.8008875116486" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="725.7248329133243" cy="454" r="6" fill="#aa491c"><title>A 3.51374%</title></circle>
+<path d="M757.8008875116486 446l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 6.65228%</title></path>
+<text x="38" y="492" font-size="14">11</text>
+<path d="M728.3361805181377 487H178.7693618304508" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="728.3361805181377" cy="487" r="6" fill="#aa491c"><title>A 3.70116%</title></circle>
+<path d="M178.7693618304508 479l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00007%</title></path>
+<text x="38" y="525" font-size="14">12</text>
+<path d="M781.7086782469837 520H195.54312479626728" stroke="#879b9e" stroke-width="2.5"/>
+<circle cx="781.7086782469837" cy="520" r="6" fill="#aa491c"><title>A 10.70486%</title></circle>
+<path d="M195.54312479626728 512l8 8 -8 8 -8 -8Z" fill="#00685d"><title>B 0.00009%</title></path>
+<text x="38" y="603" font-size="13" fill="#46636b">RWSP  /  Independent replication · 12 complete pairs of 12 · Oracle-selected queries · 13 parameters</text>
+</svg>

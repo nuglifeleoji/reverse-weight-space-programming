@@ -1,0 +1,3 @@
+# A 65th observation
+
+Post hoc, one fixed teacher P2 G02. Add one observation to the identical grid. Query A is the origin. Query B is the coordinate distinguishing the witness pair, chosen with oracle access by searching a 401 by 401 mesh. Each context gets only its own 65 observations and the architecture. One fresh high-effort response per variant, no tools or feedback. Apply the same pass criteria with affine fit to all 65 points. Reuse the P2 test points. Compare aligned parameter errors descriptively. A single pair cannot establish a causal effect. Even for B full local rank does not guarantee global uniqueness.

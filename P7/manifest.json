@@ -1,0 +1,86 @@
+{
+  "commitment": "ac7eabc9175b131cfdf11638fe4d5a5b5fb3db0fa1de64010e102e7269b7ddc1",
+  "numpy": "2.5.2",
+  "cases": [
+    {
+      "case": "wide58-01",
+      "group": "wide58",
+      "index": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 8,
+      "activation": "relu",
+      "prompt_digest": "6148d8c4dab24b49b6f515d2dc14893958932d430b845afe30b54404a30a28fd"
+    },
+    {
+      "case": "wide212-01",
+      "group": "wide212",
+      "index": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 16,
+      "activation": "relu",
+      "prompt_digest": "7ba86ac8e16201beb1c07886199c31d2751490ce2b50e38a65ef5db3ef6089d2"
+    },
+    {
+      "case": "wide212-02",
+      "group": "wide212",
+      "index": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 16,
+      "activation": "relu",
+      "prompt_digest": "4f40bdd53ac478163897e5b9faab11e4adf405607fed6fb38df0d8f4c11a52ae"
+    },
+    {
+      "case": "wide58-02",
+      "group": "wide58",
+      "index": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 8,
+      "activation": "relu",
+      "prompt_digest": "31ce0d5a8b42cbf14dec829c41737c9566aa7d868d6816bc9d0ae59dea0b9121"
+    },
+    {
+      "case": "wide58-03",
+      "group": "wide58",
+      "index": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 8,
+      "activation": "relu",
+      "prompt_digest": "c32b7788c485a90957c170f38812dd443a5307f1ed413f4aed1b77edca018d83"
+    },
+    {
+      "case": "wide212-03",
+      "group": "wide212",
+      "index": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 16,
+      "activation": "relu",
+      "prompt_digest": "39322cbfc4e8595c9b96fc8145a1069a1fc38ab98eb1f02fa5c13d7f87838e05"
+    },
+    {
+      "case": "wide212-04",
+      "group": "wide212",
+      "index": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 16,
+      "activation": "relu",
+      "prompt_digest": "9010c3072ce2d8ed4c03cc18e86e085c92546a5391e066b7e92b415f3eec5dce"
+    },
+    {
+      "case": "wide58-04",
+      "group": "wide58",
+      "index": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "width": 8,
+      "activation": "relu",
+      "prompt_digest": "a1d30cc65261d3c4fb46e02f1951b089da67b9c8688b07f4dcf02fef341c74ae"
+    }
+  ]
+}

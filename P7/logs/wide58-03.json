@@ -1,0 +1,15 @@
+{
+  "case": "wide58-03",
+  "group": "wide58",
+  "index": 3,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 8,
+  "activation": "relu",
+  "prompt_digest": "c32b7788c485a90957c170f38812dd443a5307f1ed413f4aed1b77edca018d83",
+  "started": "2026-12-30T01:05:14.933191+00:00",
+  "status": "timeout",
+  "events": [],
+  "finished": "2026-12-30T01:20:15.050373+00:00",
+  "seconds": 900.115
+}

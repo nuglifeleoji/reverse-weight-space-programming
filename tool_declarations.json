@@ -1,0 +1,30 @@
+{
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "positive_control": [
+    "clock.sleep",
+    "collaboration.followup_task",
+    "collaboration.interrupt_agent",
+    "collaboration.list_agents",
+    "collaboration.send_message",
+    "collaboration.spawn_agent",
+    "collaboration.wait_agent",
+    "functions.exec",
+    "functions.list_agent_models",
+    "functions.request_user_input_async",
+    "functions.send_message_to_user_async",
+    "functions.wait"
+  ],
+  "study_switches": [
+    "clock.sleep",
+    "functions.exec",
+    "functions.request_user_input_async",
+    "functions.send_message_to_user_async",
+    "functions.wait"
+  ],
+  "study_plus_comparison_flags": [
+    "functions.exec",
+    "functions.request_user_input_async",
+    "functions.send_message_to_user_async",
+    "functions.wait"
+  ]
+}

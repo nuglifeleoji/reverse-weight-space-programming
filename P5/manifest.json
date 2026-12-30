@@ -1,0 +1,12 @@
+{
+  "n": 3,
+  "width": 3,
+  "arms": "R",
+  "numpy": "2.5.2",
+  "commitment": "65adb1e76c286f37929bf34702e139f93c2196adf55612fe29771097a8a1e092",
+  "prompts": {
+    "R01": "16d8d17457ebed4ff71bbf125f03e7ab69fa769b5af9a98d25a0545b9fa8380c",
+    "R02": "51ffc1b0b76d8c9faf881fbaea538012a6fe68988075dd5d2d3f52762e256a7e",
+    "R03": "dc9011149cb8a93b71f6b6e276aadef3f6e7e028c88444f75aef91e53e3c5260"
+  }
+}

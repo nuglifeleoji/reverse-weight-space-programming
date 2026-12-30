@@ -1,0 +1,15 @@
+{
+  "case": "silu-03",
+  "group": "silu",
+  "index": 3,
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "width": 3,
+  "activation": "silu",
+  "prompt_digest": "3a065b1d32a59762d40fa7d4cb9c7dc24efab5c1a92834153167a370648ce743",
+  "started": "2026-12-30T01:06:47.588349+00:00",
+  "status": "timeout",
+  "events": [],
+  "finished": "2026-12-30T01:21:47.711681+00:00",
+  "seconds": 900.118
+}
